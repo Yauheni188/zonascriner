@@ -1,6 +1,0 @@
-{
-  "name": "Поток — Скринер Binance Futures и POI",
-  "description": "Фьючерсный скринер Binance (Крипто и TradFi) с картой ликвидности, ликвидациями, объёмами и автоматической разметкой зон интереса (POI).",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
